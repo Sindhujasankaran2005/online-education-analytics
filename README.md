@@ -111,13 +111,16 @@ The dataset contains student-related information and learning activity metrics.
 
 ---
 
-## Dashboard Preview
+## 📸 Dashboard Preview
 
-_Add your dashboard screenshots here._
+### Page 1 – Online Education Analytics
+![Dashboard Page 1](dashboard-page1.png)
 
-![Overview Dashboard](overview.png)
+### Page 2 – Student Engagement & Risk Analysis
+![Dashboard Page 2](dashboard-page2.png)
 
-![Student Analysis Dashboard](student_analysis.png)
+### Page 3 – Dashboard Summary
+![Dashboard Summary](dashboard-summary.png)
 
 ---
 
